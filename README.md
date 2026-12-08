@@ -97,22 +97,7 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" />
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bipulsinghaniya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=bipulsinghaniya&theme=tokyonight&hide_border=true&hide_current_streak=true" width="49%" alt="GitHub Streak" />
-</p>
-
-### 📊 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bipulsinghaniya&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" />
 </p>
 
 ---
