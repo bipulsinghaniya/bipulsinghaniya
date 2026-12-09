@@ -71,8 +71,8 @@ I'm a Full Stack Developer exploring AI/ML and building intelligent web solution
 ## 📊 LeetCode Stats
 
 <p align="center">
-  <a href="https://leetcode.com/u/bipulsinghaniya/">
-    <img src="https://leetcard.jacoblin.cool/bipulsinghaniya?theme=dark&font=Baloo&ext=heatmap" />
+  <a href="https://leetcode.com/u/Bipul_Singhaniya/">
+    <img src="https://leetcard.jacoblin.cool/Bipul_Singhaniya?theme=dark&font=Baloo" alt="LeetCode Stats" />
   </a>
 </p>
 
