@@ -1,4 +1,4 @@
-<img src="mybanner_ai_ml (1).png" alt="banner" width="100%">
+ <img src="mybanner_ai_ml (1).png" alt="banner" width="100%">
 
 I'm a Full Stack Developer exploring AI/ML and building intelligent web solutions.
 
@@ -9,64 +9,112 @@ I'm a Full Stack Developer exploring AI/ML and building intelligent web solution
 - 🤖 Building Generative AI and Agentic AI applications
 - 🔬 Interested in Federated Learning & AI Research
 
-## 🛠️ Technologies & Tools
+## ⚡ Two Domains. One Vision.
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+<p align="center">
+  <i>Building intelligent systems with AI and scalable software engineering.</i>
 </p>
 
-### Full Stack Development
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 Artificial Intelligence</h3>
+
+<h4>Machine Learning & Deep Learning</h4>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,redux,nextjs,nodejs,express,tailwind" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow&theme=dark" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
-### Generative AI & Agentic AI
+<h4>Generative & Agentic AI</h4>
 
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs-7B2CBF?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI_Agents-009688?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLMs-9333EA?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_Agents-0891B2?style=flat-square" />
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
 </p>
 
-### Backend & Databases
+<h4>Research Interests</h4>
+
+<ul>
+  <li>Federated Learning</li>
+  <li>Computer Vision</li>
+  <li>LoRA & Foundation Models</li>
+  <li>Medical Image Segmentation</li>
+</ul>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">💻 Software Engineering</h3>
+
+<h4>Programming Languages</h4>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,mysql,postgres,redis" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts&theme=dark" />
 </p>
 
-### Developer Tools
+<h4>Frontend Development</h4>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,redux,nextjs,tailwind&theme=dark" />
+</p>
+
+<h4>Backend Development</h4>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark" />
+</p>
+
+<h4>Databases & Caching</h4>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" />
+</p>
+
+<h4>Engineering Fundamentals</h4>
+
+<ul>
+  <li>Data Structures & Algorithms</li>
+  <li>REST API Development</li>
+  <li>Authentication & Authorization</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">🛠️ Developer Toolkit</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" />
 </p>
 
 ## 🏆 Achievements
 
-- Solved 700+ DSA problems across LeetCode and GeeksforGeeks.
-- Winner of Defend The Kingdom Hackathon – Infineon.
-- Secured Rank 5 in AlgoUniversity Graphs Contest.
-- Selected among the Top 10% Competitive Programming Batch.
+- Solved **700+ DSA problems** across LeetCode and GeeksforGeeks.
+- **Winner** of Defend The Kingdom Hackathon – Infineon.
+- Secured **Rank 5** in AlgoUniversity Graphs Contest.
+- Selected among the **Top 10% Competitive Programming Batch**.
 
 ## 📊 LeetCode Stats
 
@@ -78,7 +126,7 @@ I'm a Full Stack Developer exploring AI/ML and building intelligent web solution
 
 ## 🌐 Connect With Me
 
-<p>
+<p align="center">
   <a href="https://bipulsinghaniya.in">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
