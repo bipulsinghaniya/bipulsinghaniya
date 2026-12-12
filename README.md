@@ -1,4 +1,4 @@
- <img src="mybanner_ai_ml (1).png" alt="banner" width="100%">
+<img src="mybanner_ai_ml (1).png" alt="banner" width="100%">
 
 I'm a Full Stack Developer exploring AI/ML and building intelligent web solutions.
 
@@ -15,23 +15,56 @@ I'm a Full Stack Developer exploring AI/ML and building intelligent web solution
   <i>Building intelligent systems with AI and scalable software engineering.</i>
 </p>
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
+  <h3>🧠 Artificial Intelligence</h3>
+</td>
+<td width="50%" align="center">
+  <h3>💻 Software Engineering</h3>
+</td>
+</tr>
 
-<h3 align="center">🧠 Artificial Intelligence</h3>
+<tr>
+<td width="50%" align="center" valign="middle">
 
 <h4>Machine Learning & Deep Learning</h4>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&theme=dark" height="45" />
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-</p>
+</td>
+
+<td width="50%" align="center" valign="middle">
+
+<h4>Frontend Development</h4>
+
+<img src="https://skillicons.dev/icons?i=html,css,react,redux,nextjs,tailwind&theme=dark" height="45" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<h4>Data Science</h4>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+
+</td>
+
+<td width="50%" align="center" valign="middle">
+
+<h4>Backend Development</h4>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark" height="45" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="middle">
 
 <h4>Generative & Agentic AI</h4>
 
@@ -40,67 +73,37 @@ I'm a Full Stack Developer exploring AI/ML and building intelligent web solution
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" />
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/LLMs-9333EA?style=flat-square" />
   <img src="https://img.shields.io/badge/AI_Agents-0891B2?style=flat-square" />
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
   <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
 </p>
 
-<h4>Research Interests</h4>
-
-<ul>
-  <li>Federated Learning</li>
-  <li>Computer Vision</li>
-  <li>LoRA & Foundation Models</li>
-  <li>Medical Image Segmentation</li>
-</ul>
-
 </td>
 
-<td width="50%" valign="top">
-
-<h3 align="center">💻 Software Engineering</h3>
-
-<h4>Programming Languages</h4>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts&theme=dark" />
-</p>
-
-<h4>Frontend Development</h4>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,redux,nextjs,tailwind&theme=dark" />
-</p>
-
-<h4>Backend Development</h4>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark" />
-</p>
+<td width="50%" align="center" valign="middle">
 
 <h4>Databases & Caching</h4>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" />
-</p>
-
-<h4>Engineering Fundamentals</h4>
-
-<ul>
-  <li>Data Structures & Algorithms</li>
-  <li>REST API Development</li>
-  <li>Authentication & Authorization</li>
-</ul>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" height="45" />
 
 </td>
 </tr>
 </table>
 
+<h3 align="center">💡 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" height="45" />
+</p>
+
 <h3 align="center">🛠️ Developer Toolkit</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark" height="45" />
 </p>
 
 <p align="center">
